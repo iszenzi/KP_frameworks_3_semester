@@ -1,0 +1,20 @@
+# В Git входят только материалы для проверки. Рабочие данные и окружения остаются локально.
+/*
+!/.gitignore
+!/README.md
+!/notebooks/
+/notebooks/*
+!/notebooks/reviews.ipynb
+!/notebooks/helmets_train.ipynb
+!/notebooks/helmets_analysis.ipynb
+!/results/
+/results/*
+!/results/reviews.csv
+!/results/helmets.csv
+!/results/reviews.png
+!/results/helmets.png
+!/results/predictions.jpg
+!/materials/
+/materials/*
+!/materials/annotation.md
+!/materials/reproduction.md
