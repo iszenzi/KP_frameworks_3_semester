@@ -36,7 +36,9 @@
 
 Из 5 000 фотографий исходного каталога отобрали 3 000. Синтетические кадры чаще содержат один объект. Доля голов без касок среди рамок снизилась с 23,41% в базе до 15,08% в синтетике. Влияние этого различия отдельно не измеряли.
 
-**Просмотр без вычислений.** В Colab сохранены [исходный блокнот обучения](https://colab.research.google.com/drive/1RvPQgR3sftZihyEXgbzzx7PosPvZFZta) и [анализ предсказаний](https://colab.research.google.com/drive/16rNRCX1KlJ0uFb6cDVFDxI49jjkZeb03). В GitHub доступна [копия анализа](../notebooks/helmets_analysis.ipynb) с сохранёнными рисунками и отдельными ячейками для пересчёта EDA, FID и UMAP.
+**Просмотр без вычислений.** Откройте один и тот же блокнот анализа [на GitHub](../notebooks/helmets_analysis.ipynb) или [в Google Colab](https://colab.research.google.com/github/iszenzi/KP_frameworks_3_semester/blob/main/notebooks/helmets_analysis.ipynb). В нём сохранены выводы ячеек, графики и семь примеров предсказаний. Отдельно доступен [исходный блокнот обучения](https://colab.research.google.com/drive/1RvPQgR3sftZihyEXgbzzx7PosPvZFZta).
+
+**Пересчёт анализа.** Для EDA, FID и UMAP достаточно архива данных в папке «Мой диск / Colab Notebooks». Для повторного расчёта согласия разметчиков, интервалов и галереи понадобится архив восстановления `recovery.zip` в корне «Моего диска». Он уже содержит данные и сохранённые предсказания. Запускайте ячейки раздела «Пересчёт результатов» по порядку.
 
 **Повторное обучение.** Сохраните `hard_hat_colab_data.zip` в «Мой диск / Colab Notebooks». Откройте [helmets_train.ipynb](../notebooks/helmets_train.ipynb) в Colab, выберите NVIDIA GPU и выполните все ячейки. Репозиторная копия пишет в отдельную папку `KP_hard_hat_repeat`. Для продолжения прерванного запуска используйте ту же папку. Первоначальные эксперименты проводились на Tesla T4 с Ultralytics 8.3.228, YOLO11n, AdamW, seed 42, размером входа 512 и пакетом 32.
 
