@@ -1,20 +1,27 @@
-# В Git входят только материалы для проверки. Рабочие данные и окружения остаются локально.
+# Публикуются только материалы итоговых экспериментов. Датасеты, веса и рабочие файлы хранятся отдельно.
 /*
 !/.gitignore
 !/README.md
+!/Курсовая.docx
 !/notebooks/
 /notebooks/*
 !/notebooks/reviews.ipynb
-!/notebooks/helmets_train.ipynb
-!/notebooks/helmets_analysis.ipynb
+!/notebooks/helmets_train_andrey_scratch.ipynb
+!/notebooks/helmets_train_ilya_scratch.ipynb
+!/notebooks/helmets_analysis_detailed.ipynb
 !/results/
 /results/*
-!/results/reviews.csv
-!/results/helmets.csv
-!/results/reviews.png
-!/results/helmets.png
-!/results/predictions.jpg
+!/results/helmets/
+!/results/reviews/
 !/materials/
 /materials/*
 !/materials/annotation.md
 !/materials/reproduction.md
+# Локальные служебные файлы, архивы и веса даже в опубликованных каталогах.
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+*.pt
+*.pth
+*.npz

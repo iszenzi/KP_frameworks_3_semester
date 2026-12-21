@@ -1,0 +1,15 @@
+{
+  "full_source_sha256": "74daa3c3f926e90b5983a0236bcd7283bd41f9cfaec8a0a56b7ed8ef07b925d3",
+  "embedded_sha256": "4bd392985af71b239659f19d6dd2764949cb5288304273d1d4c6ccec32b9fadb",
+  "real_R": 1407,
+  "real_H": 100,
+  "synthetic_all": 1600,
+  "synthetic_R_only": 1492,
+  "manual_linked_synthetic_excluded": 108,
+  "real_test": 153,
+  "folds": 5,
+  "cv_trainings": 30,
+  "final_trainings": 6,
+  "pilot_trainings": 3,
+  "no_pretraining": true
+}

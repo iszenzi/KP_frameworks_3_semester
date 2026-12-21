@@ -1,0 +1,28 @@
+{
+  "seed": 20261213,
+  "C": 1.0,
+  "pilot_candidates": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "feature_limit": 12000,
+  "min_df": 2,
+  "features": "word 1-2, char 3-4 within word",
+  "tf": "sublinear",
+  "idf": "smooth",
+  "normalize": "L2",
+  "optimizer": "full batch Adam",
+  "learning_rate": 0.075,
+  "updates": 100,
+  "init": "zero",
+  "K": 5,
+  "variants": [
+    "R",
+    "R+H",
+    "R+S",
+    "R+H+S",
+    "R+S_control",
+    "R+H+Sh"
+  ]
+}

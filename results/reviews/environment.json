@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "processor": "arm",
+  "cpu_count": 10,
+  "device": "CPU",
+  "seed": 20261213,
+  "implementation": "TF-IDF (word/char) + binary logistic regression implemented in NumPy, Adam full batch, zero initialization"
+}
