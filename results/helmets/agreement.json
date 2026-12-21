@@ -1,0 +1,10 @@
+{
+  "images": 50,
+  "boxes_a": 136,
+  "boxes_b": 134,
+  "matched": 113,
+  "mean_iou": 0.7986795891607934,
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "match_rate": 0.837037037037037
+}

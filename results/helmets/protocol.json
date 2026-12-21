@@ -1,0 +1,246 @@
+{
+  "fingerprint": {
+    "dataset_sha256": "b000afb9aa0828c67476d6c22574d1ada064834b6cfe8e8b683ad0b917d82cef",
+    "archive_sha256": {
+      "base": "7d222728a2454f41a577c1842a74d5da51fcb5f01062b84abc43e7019850d7a4",
+      "manual": "357c7fd368506b69147be8b1b517b4c28948dfc52c4d701da438284e8890f977",
+      "synthetic": "942eb1ead84bb5e33ffa54a32ac6a472592298cb9ae523116813a7802c31ac8c"
+    },
+    "protocol_sha256": "a84ccd751bfdc0009ba3923081522b3b4a9f8f9789f62edf79fb8da6c40aaa5c",
+    "series": "yolo26n_scratch_b000afb9aa0828c6_a84ccd751bfdc000"
+  },
+  "source_counts": {
+    "base": 3000,
+    "manual": 50,
+    "synthetic": 3000,
+    "synthetic_equal": 50
+  },
+  "equal_names": [
+    "SYN_00052.png",
+    "SYN_00058.png",
+    "SYN_00144.png",
+    "SYN_00159.png",
+    "SYN_00549.png",
+    "SYN_00579.png",
+    "SYN_00624.png",
+    "SYN_00780.png",
+    "SYN_00950.png",
+    "SYN_01355.png",
+    "SYN_01389.png",
+    "SYN_01413.png",
+    "SYN_01850.png",
+    "SYN_02511.png",
+    "SYN_02810.png",
+    "SYN_02876.png",
+    "SYN_03114.png",
+    "SYN_03309.png",
+    "V2_M1_00108.png",
+    "V2_M1_00157.png",
+    "V2_M1_00260.png",
+    "V2_M1_00280.png",
+    "V2_M1_00553.png",
+    "V2_M1_00589.png",
+    "V2_M1_00605.png",
+    "V2_M2_00024.png",
+    "V2_M2_00127.png",
+    "V2_M2_00323.png",
+    "V2_M2_00355.png",
+    "V2_M2_00367.png",
+    "V2_M2_00392.png",
+    "V2_M2_00447.png",
+    "V2_M2_00457.png",
+    "V2_M2_00621.png",
+    "V2_M2_00865.png",
+    "V2_M2_00904.png",
+    "V3_M1_00160.png",
+    "V3_M1_00582.png",
+    "V3_M1_00673.png",
+    "V3_M1_00750.png",
+    "V3_M1_00890.png",
+    "V3_M1_00904.png",
+    "V4_M1_00118.png",
+    "V4_M1_00553.png",
+    "V4_M1_00592.png",
+    "V4_M1_00867.png",
+    "V4_M1_01012.png",
+    "V4_M1_01156.png",
+    "V4_M1_01699.png",
+    "V4_M1_01993.png"
+  ],
+  "equal_selection": {
+    "manual": {
+      "images": 50,
+      "helmet_images": 33,
+      "head_images": 23,
+      "mixed_images": 6,
+      "multiple_objects": 29,
+      "five_or_more_objects": 7,
+      "helmet_boxes": 68,
+      "head_boxes": 71,
+      "source_versions": {}
+    },
+    "synthetic_equal": {
+      "images": 50,
+      "helmet_images": 33,
+      "head_images": 23,
+      "mixed_images": 6,
+      "multiple_objects": 29,
+      "five_or_more_objects": 7,
+      "helmet_boxes": 75,
+      "head_boxes": 46,
+      "source_versions": {
+        "V1": 18,
+        "V2": 7,
+        "V2A": 11,
+        "V3": 6,
+        "V4": 8
+      }
+    }
+  },
+  "train_counts": {
+    "fold_1": {
+      "base": 2040,
+      "manual": 2090,
+      "synthetic_equal": 2090,
+      "combined_equal": 2140,
+      "synthetic_full": 5040,
+      "combined_full": 5090
+    },
+    "fold_2": {
+      "base": 2040,
+      "manual": 2090,
+      "synthetic_equal": 2090,
+      "combined_equal": 2140,
+      "synthetic_full": 5040,
+      "combined_full": 5090
+    },
+    "fold_3": {
+      "base": 2040,
+      "manual": 2090,
+      "synthetic_equal": 2090,
+      "combined_equal": 2140,
+      "synthetic_full": 5040,
+      "combined_full": 5090
+    },
+    "fold_4": {
+      "base": 2040,
+      "manual": 2090,
+      "synthetic_equal": 2090,
+      "combined_equal": 2140,
+      "synthetic_full": 5040,
+      "combined_full": 5090
+    },
+    "fold_5": {
+      "base": 2040,
+      "manual": 2090,
+      "synthetic_equal": 2090,
+      "combined_equal": 2140,
+      "synthetic_full": 5040,
+      "combined_full": 5090
+    },
+    "final": {
+      "base": 2550,
+      "manual": 2600,
+      "synthetic_equal": 2600,
+      "combined_equal": 2650,
+      "synthetic_full": 5550,
+      "combined_full": 5600
+    }
+  },
+  "test_count": 450,
+  "protocol": {
+    "schema": 2,
+    "model": "yolo26n.yaml",
+    "ultralytics": "8.4.244",
+    "seed": 42,
+    "parameters": {
+      "epochs": 50,
+      "patience": 10,
+      "imgsz": 512,
+      "batch": 32,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "lrf": 0.01,
+      "weight_decay": 0.0005,
+      "seed": 42,
+      "deterministic": true,
+      "workers": 2,
+      "amp": true,
+      "pretrained": false,
+      "cache": false,
+      "plots": true,
+      "mosaic": 1.0,
+      "mixup": 0.0,
+      "close_mosaic": 3,
+      "warmup_epochs": 3.0,
+      "save": true,
+      "multi_scale": 0.0
+    },
+    "variants": {
+      "base": [
+        "База",
+        []
+      ],
+      "manual": [
+        "База + H",
+        [
+          "manual"
+        ]
+      ],
+      "synthetic_equal": [
+        "База + S₅₀",
+        [
+          "synthetic_equal"
+        ]
+      ],
+      "combined_equal": [
+        "База + H + S₅₀",
+        [
+          "manual",
+          "synthetic_equal"
+        ]
+      ],
+      "synthetic_full": [
+        "База + S все",
+        [
+          "synthetic"
+        ]
+      ],
+      "combined_full": [
+        "База + H + S все",
+        [
+          "manual",
+          "synthetic"
+        ]
+      ]
+    },
+    "assignment": {
+      "andrey": [
+        "base",
+        "manual",
+        "synthetic_equal"
+      ],
+      "ilya": [
+        "combined_equal",
+        "synthetic_full",
+        "combined_full"
+      ]
+    },
+    "evaluation": {
+      "imgsz": 512,
+      "batch": 32,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300,
+      "workers": 2,
+      "plots": true,
+      "verbose": false
+    },
+    "noise_sigmas": [
+      15,
+      30
+    ],
+    "synthetic_equal_selection": "seeded stratified sample matching manual image-level class presence and object count buckets 1, 2, 3-4, 5+",
+    "final_epochs": "rounded median of best mAP50-95 epochs over all 30 CV runs"
+  }
+}
